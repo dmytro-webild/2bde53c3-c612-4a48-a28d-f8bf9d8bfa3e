@@ -67,7 +67,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_39wUS55JyAFrwEMgYtJH8uLR3B2/a-high-energy-dynamic-shot-of-dancers-in-1774607706812-4945d988.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_39wUS55JyAFrwEMgYtJH8uLR3B2/a-high-energy-dynamic-shot-of-dancers-in-1774607706812-4945d988.png?_wi=1"
     />
   </div>
 
@@ -103,10 +103,10 @@ export default function LandingPage() {
           title: "Street Dance",
           description: "High energy street choreography.",
           phoneOne: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_39wUS55JyAFrwEMgYtJH8uLR3B2/close-up-action-shot-of-a-dance-class-fo-1774607707713-5ec63b02.png",
+            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_39wUS55JyAFrwEMgYtJH8uLR3B2/close-up-action-shot-of-a-dance-class-fo-1774607707713-5ec63b02.png?_wi=1",
           },
           phoneTwo: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_39wUS55JyAFrwEMgYtJH8uLR3B2/a-high-energy-dynamic-shot-of-dancers-in-1774607706812-4945d988.png",
+            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_39wUS55JyAFrwEMgYtJH8uLR3B2/a-high-energy-dynamic-shot-of-dancers-in-1774607706812-4945d988.png?_wi=2",
           },
         },
         {
@@ -114,10 +114,10 @@ export default function LandingPage() {
           title: "Contemporary",
           description: "Expressive movements, refined technique.",
           phoneOne: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_39wUS55JyAFrwEMgYtJH8uLR3B2/close-up-action-shot-of-a-dance-class-fo-1774607707713-5ec63b02.png",
+            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_39wUS55JyAFrwEMgYtJH8uLR3B2/close-up-action-shot-of-a-dance-class-fo-1774607707713-5ec63b02.png?_wi=2",
           },
           phoneTwo: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_39wUS55JyAFrwEMgYtJH8uLR3B2/a-high-energy-dynamic-shot-of-dancers-in-1774607706812-4945d988.png",
+            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_39wUS55JyAFrwEMgYtJH8uLR3B2/a-high-energy-dynamic-shot-of-dancers-in-1774607706812-4945d988.png?_wi=3",
           },
         },
         {
@@ -125,10 +125,10 @@ export default function LandingPage() {
           title: "Club Hip-Hop",
           description: "The best beats, the freshest moves.",
           phoneOne: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_39wUS55JyAFrwEMgYtJH8uLR3B2/close-up-action-shot-of-a-dance-class-fo-1774607707713-5ec63b02.png",
+            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_39wUS55JyAFrwEMgYtJH8uLR3B2/close-up-action-shot-of-a-dance-class-fo-1774607707713-5ec63b02.png?_wi=3",
           },
           phoneTwo: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_39wUS55JyAFrwEMgYtJH8uLR3B2/a-high-energy-dynamic-shot-of-dancers-in-1774607706812-4945d988.png",
+            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_39wUS55JyAFrwEMgYtJH8uLR3B2/a-high-energy-dynamic-shot-of-dancers-in-1774607706812-4945d988.png?_wi=4",
           },
         },
       ]}
